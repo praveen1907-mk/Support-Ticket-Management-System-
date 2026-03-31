@@ -1,0 +1,8 @@
+<form action="/update" method="post">
+<input type="hidden" name="ticketid" th:value="${ticket.ticketid}">
+Username: <input type="text" name="username" th:value="${ticket.username}"><br>
+Issue: <input type="text" name="issuedescription" th:value="${ticket.issuedescription}"><br>
+Priority: <input type="text" name="priority" th:value="${ticket.priority}"><br>
+Status: <input type="text" name="status" th:value="${ticket.status}"><br>
+<button type="submit">Update</button>
+</form>

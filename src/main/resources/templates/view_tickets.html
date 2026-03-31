@@ -1,0 +1,18 @@
+<table border="1">
+<tr>
+<th>ID</th><th>User</th><th>Issue</th><th>Priority</th><th>Status</th><th>Action</th>
+</tr>
+
+<tr th:each="t : ${tickets}">
+<td th:text="${t.ticketid}"></td>
+<td th:text="${t.username}"></td>
+<td th:text="${t.issuedescription}"></td>
+<td th:text="${t.priority}"></td>
+<td th:text="${t.status}"></td>
+<td>
+<a th:href="@{'/edit/' + ${t.ticketid}}">Edit</a>
+<a th:href="@{'/delete/' + ${t.ticketid}}">Delete</a>
+</td>
+</tr>
+
+</table>
